@@ -1,0 +1,6 @@
+rules:
+  - id: sql-built-from-fstring
+    languages: [python]
+    severity: ERROR
+    message: SQL built with string formatting. Use a parameterized query instead.
+    pattern: $CURSOR.execute(f"...{$X}...")
